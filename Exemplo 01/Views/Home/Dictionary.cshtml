@@ -1,0 +1,21 @@
+﻿@model Dictionary<int, string>
+
+<h1>Tabela</h1>
+
+<table>
+     <thead>
+         <tr>
+            <th>ID</th>
+            <th>Valor</th>
+		</tr>
+     </thead>
+     <tbody>
+                  @foreach(var data in Model)
+         {
+             <tr>
+                 <td>@data.Key</td>
+                 <td>@data.Value</td>
+             </tr>
+		}
+     </tbody>
+</table>
